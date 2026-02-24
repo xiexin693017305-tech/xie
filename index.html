@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>跳转中...</title></head>
+<body>
+    <script>
+        // 在这里填入你想要跳转的多个链接
+        const urls = [
+            "https://alidocs.dingtalk.com/notable/share/form/v011X3lE5jw9yoYKlJb_fEPFcLL_Rhm5Qi5",
+            "https://alidocs.dingtalk.com/notable/share/form/v011X3lE5jw9yoYKlJb_41qIYgy_i05tvES",
+            "https://alidocs.dingtalk.com/notable/share/form/v011X3lE5jw9yoYKlJb_KGCGcMc_jNkRmJx"
+        ];
+        // 随机跳转逻辑
+        const target = urls[Math.floor(Math.random() * urls.length)];
+        window.location.replace(target);
+    </script>
+</body>
+</html>
